@@ -14,8 +14,8 @@ Gem::Specification.new do |spec|
   spec.metadata["homepage_uri"] = spec.homepage
   spec.metadata["changelog_uri"] = "https://github.com/phothinmg/jekyll-minify-js/blob/main/CHANGELOG.md"
   spec.metadata["rubygems_mfa_required"] = "true"
-  spec.files = [*Dir["lib/**/*.rb"], *Dir["assets/**/*"], "LICENSE.txt", "README.md"]
+  spec.files = [*Dir["lib/**/*.rb"], "LICENSE.txt", "README.md"]
   spec.require_paths = ["lib"]
   spec.add_dependency "jekyll", "~> 4.4"
-  spec.add_dependency "open3", ">= 0.2.1"
+  spec.add_dependency "terser", ">= 1.2.7"
 end
