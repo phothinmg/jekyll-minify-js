@@ -42,10 +42,9 @@ minify_js:
   enable: true
   entry_dir: js
   output_dir: js
-  terser_opts:
-    compress: true
-    mangle: true
-    source_map: true
+  compress: true
+  mangle: true
+  source_map: true
 ```
 
 ### Options
